@@ -30,6 +30,7 @@
    </scm>
    <properties>
       <java.version>21</java.version>
+      <jkube.version>1.16.2</jkube.version>
    </properties>
    <dependencies>
 
